@@ -1,0 +1,5 @@
+Level,Decision_Field,Decision,Count,Proportion
+3,Classifier,LR,6,0.6666666666666666
+3,Classifier,XGB,3,0.3333333333333333
+3,Feature_Method,anova_kbest,9,1.0
+3,Selected_k,10,9,1.0

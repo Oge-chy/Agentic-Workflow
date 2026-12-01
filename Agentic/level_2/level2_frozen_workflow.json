@@ -1,0 +1,80 @@
+{
+  "freeze_id": "846ffd7b32c96515c29fbd706ca21843baa6301745cc5f71197428c889bc7b26",
+  "frozen_configuration": {
+    "level": 2,
+    "dataset": "UCI Breast Cancer Wisconsin Diagnostic (UCI ID 17)",
+    "Classifier": "LogisticRegression",
+    "feature_method": "anova_kbest",
+    "selected_k": 10,
+    "selected_features": [
+      "radius1",
+      "perimeter1",
+      "area1",
+      "concavity1",
+      "concave_points1",
+      "radius3",
+      "perimeter3",
+      "area3",
+      "concavity3",
+      "concave_points3"
+    ],
+    "decision_source": "final Level 2 agent run on all development rows",
+    "development_rows_available_to_agent": 455,
+    "development_cv_folds": 5,
+    "positive_class": "malignant (M), encoded as 1",
+    "final_split": "stratified 80/20 split with random_state=42",
+    "test_policy": "save fitted development model, reload it, and score reserved test rows once",
+    "model_file": "level2_frozen_model.joblib",
+    "model_sha256": "1dcc9e084df6b47c8bb17a98e59b9759b84da7217ce0e07a8d4e52140acfd1a7"
+  },
+  "test_evaluation_count": 1,
+  "evaluated_at_utc": "2026-11-23T21:15:51.950858+00:00",
+  "development_cv_metrics": {
+    "f1_mean": 0.9369975714313806,
+    "f1_sd": 0.04870725638690679
+  },
+  "test_metrics": {
+    "Accuracy": 0.956140350877193,
+    "Precision": 0.9743589743589743,
+    "Recall": 0.9047619047619048,
+    "F1": 0.9382716049382716,
+    "AUC": 0.9973544973544974
+  },
+  "final_agent_run_checkpoint": "level2_final_agent_run.json",
+  "final_agent_run_csv": "level2_final_agent_run.csv",
+  "final_agent_run": {
+    "Status": "completed",
+    "Agent_Runtime": 3.202491000003647,
+    "Agent_Final_Response": "{'Selected feature-selection path': 'Path B \u2013 ANOVA SelectKBest with k=10', 'Selected k': 10, 'Mean CV F1': 0.9369975714313806, 'F1 standard deviation': 0.04870725638690679, 'Reasoning': 'The ANOVA analysis ranked the features by their discriminative power. The top 10 features (concave_points3, perimeter3, radius3, concave_points1, perimeter1, area3, radius1, area1, concavity1, concavity3) capture the majority of variance between benign and malignant samples while keeping the feature set compact. Selecting k=10 balances model simplicity and performance, avoiding overfitting and reducing computational cost compared to using all 30 features. Five\u2011fold cross\u2011validation confirms strong performance (F1 \u2248 0.937 \u00b1 0.049), indicating that this subset is robust and effective for the fixed Logistic Regression classifier.'}",
+    "Evaluation_Attempts": 1,
+    "CV_Folds": 5,
+    "Development_CV_Metrics_Mean": "{\"Accuracy\": 0.9538461538461538, \"Precision\": 0.9583928571428573, \"Recall\": 0.9176470588235294, \"F1\": 0.9369975714313806, \"AUC\": 0.9851393188854489}",
+    "Development_CV_Metrics_SD": "{\"Accuracy\": 0.03594599392043106, \"Precision\": 0.05743369069222884, \"Recall\": 0.05261336417646565, \"F1\": 0.04870725638690679, \"AUC\": 0.013383106719585288}",
+    "Development_CV_Fold_Metrics": "[{\"Accuracy\": 0.9560439560439561, \"Precision\": 1.0, \"Recall\": 0.8823529411764706, \"F1\": 0.9375, \"AUC\": 0.9943240454076367}, {\"Accuracy\": 0.989010989010989, \"Precision\": 1.0, \"Recall\": 0.9705882352941176, \"F1\": 0.9850746268656716, \"AUC\": 0.9989680082559339}, {\"Accuracy\": 0.9120879120879121, \"Precision\": 0.90625, \"Recall\": 0.8529411764705882, \"F1\": 0.8787878787878788, \"AUC\": 0.9700722394220846}, {\"Accuracy\": 0.9230769230769231, \"Precision\": 0.8857142857142857, \"Recall\": 0.9117647058823529, \"F1\": 0.8985507246376812, \"AUC\": 0.9716202270381837}, {\"Accuracy\": 0.989010989010989, \"Precision\": 1.0, \"Recall\": 0.9705882352941176, \"F1\": 0.9850746268656716, \"AUC\": 0.9907120743034056}]",
+    "Input_Tokens": 13147,
+    "Output_Tokens": 702,
+    "Total_Tokens": 13849,
+    "API_Cost_USD": 0.0016657,
+    "Feature_Method": "anova_kbest",
+    "Selected_k": 10,
+    "Selected_Features": "[\"radius1\", \"perimeter1\", \"area1\", \"concavity1\", \"concave_points1\", \"radius3\", \"perimeter3\", \"area3\", \"concavity3\", \"concave_points3\"]",
+    "Evaluation_History": "{\"method\": \"anova_kbest\", \"selected_features\": [\"radius1\", \"perimeter1\", \"area1\", \"concavity1\", \"concave_points1\", \"radius3\", \"perimeter3\", \"area3\", \"concavity3\", \"concave_points3\"], \"development_cv_f1_mean\": null}"
+  },
+  "computation": {
+    "development_cv_runtime_seconds": 0.2320175000349991,
+    "final_development_fit_runtime_seconds": 0.0335215000086464,
+    "model_save_runtime_seconds": 0.02899919997435063,
+    "model_load_runtime_seconds": 0.0067122000036761165,
+    "final_test_scoring_wall_seconds": 0.048120299994479865,
+    "final_test_scoring_cpu_seconds": 0.03125,
+    "final_workflow_wall_seconds": 3.4556855999981053,
+    "final_workflow_cpu_seconds": 0.5,
+    "model_fits": 6,
+    "agent_api_cost_usd": 0.0016657,
+    "agent_tokens": 13849
+  },
+  "model_file": "level2_frozen_model.joblib",
+  "model_sha256": "1dcc9e084df6b47c8bb17a98e59b9759b84da7217ce0e07a8d4e52140acfd1a7",
+  "results_file": "level2_final_test.csv",
+  "test_data_source": "UCI ucimlrepo fetch_ucirepo(id=17)"
+}

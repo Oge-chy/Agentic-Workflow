@@ -1,0 +1,155 @@
+{
+  "status": "completed",
+  "checkpointed_at_utc": "2026-11-23T21:15:51.762523+00:00",
+  "test_evaluated": false,
+  "development_rows_seen_by_agent": 455,
+  "agent_decision": {
+    "feature_method": "anova_kbest",
+    "selected_k": 10,
+    "selected_features": [
+      "radius1",
+      "perimeter1",
+      "area1",
+      "concavity1",
+      "concave_points1",
+      "radius3",
+      "perimeter3",
+      "area3",
+      "concavity3",
+      "concave_points3"
+    ],
+    "actions": [
+      "inspect_data",
+      "analyze_anova",
+      "select_kbest",
+      "evaluate_selected_pipeline"
+    ],
+    "anova_top_features": [
+      {
+        "feature": "concave_points3",
+        "f_score": 733.724932573945,
+        "p_value": 8.778594291892492e-97
+      },
+      {
+        "feature": "perimeter3",
+        "f_score": 717.2464871041375,
+        "p_value": 2.0930462659246765e-95
+      },
+      {
+        "feature": "radius3",
+        "f_score": 692.8613952605764,
+        "p_value": 2.4836884514619532e-93
+      },
+      {
+        "feature": "concave_points1",
+        "f_score": 684.5268452011298,
+        "p_value": 1.3008746855130125e-92
+      },
+      {
+        "feature": "perimeter1",
+        "f_score": 548.4132358502844,
+        "p_value": 4.6875208947030046e-80
+      },
+      {
+        "feature": "area3",
+        "f_score": 522.1889466673216,
+        "p_value": 1.932386629687244e-77
+      },
+      {
+        "feature": "radius1",
+        "f_score": 511.2748478447927,
+        "p_value": 2.48505279942165e-76
+      },
+      {
+        "feature": "area1",
+        "f_score": 444.8575181970792,
+        "p_value": 2.691158241370036e-69
+      },
+      {
+        "feature": "concavity1",
+        "f_score": 397.5920817649989,
+        "p_value": 5.781926028769622e-64
+      },
+      {
+        "feature": "concavity3",
+        "f_score": 319.5077762009705,
+        "p_value": 1.8208075772138832e-54
+      }
+    ],
+    "final_report": "{'Selected feature-selection path': 'Path B \u2013 ANOVA SelectKBest with k=10', 'Selected k': 10, 'Mean CV F1': 0.9369975714313806, 'F1 standard deviation': 0.04870725638690679, 'Reasoning': 'The ANOVA analysis ranked the features by their discriminative power. The top 10 features (concave_points3, perimeter3, radius3, concave_points1, perimeter1, area3, radius1, area1, concavity1, concavity3) capture the majority of variance between benign and malignant samples while keeping the feature set compact. Selecting k=10 balances model simplicity and performance, avoiding overfitting and reducing computational cost compared to using all 30 features. Five\u2011fold cross\u2011validation confirms strong performance (F1 \u2248 0.937 \u00b1 0.049), indicating that this subset is robust and effective for the fixed Logistic Regression classifier.'}"
+  },
+  "development_cv": {
+    "folds": 5,
+    "metrics_mean": {
+      "Accuracy": 0.9538461538461538,
+      "Precision": 0.9583928571428573,
+      "Recall": 0.9176470588235294,
+      "F1": 0.9369975714313806,
+      "AUC": 0.9851393188854489
+    },
+    "metrics_sd": {
+      "Accuracy": 0.03594599392043106,
+      "Precision": 0.05743369069222884,
+      "Recall": 0.05261336417646565,
+      "F1": 0.04870725638690679,
+      "AUC": 0.013383106719585288
+    },
+    "fold_metrics": [
+      {
+        "Accuracy": 0.9560439560439561,
+        "Precision": 1.0,
+        "Recall": 0.8823529411764706,
+        "F1": 0.9375,
+        "AUC": 0.9943240454076367
+      },
+      {
+        "Accuracy": 0.989010989010989,
+        "Precision": 1.0,
+        "Recall": 0.9705882352941176,
+        "F1": 0.9850746268656716,
+        "AUC": 0.9989680082559339
+      },
+      {
+        "Accuracy": 0.9120879120879121,
+        "Precision": 0.90625,
+        "Recall": 0.8529411764705882,
+        "F1": 0.8787878787878788,
+        "AUC": 0.9700722394220846
+      },
+      {
+        "Accuracy": 0.9230769230769231,
+        "Precision": 0.8857142857142857,
+        "Recall": 0.9117647058823529,
+        "F1": 0.8985507246376812,
+        "AUC": 0.9716202270381837
+      },
+      {
+        "Accuracy": 0.989010989010989,
+        "Precision": 1.0,
+        "Recall": 0.9705882352941176,
+        "F1": 0.9850746268656716,
+        "AUC": 0.9907120743034056
+      }
+    ],
+    "f1_mean": 0.9369975714313806,
+    "f1_sd": 0.04870725638690679,
+    "runtime_seconds": 0.2320175000349991
+  },
+  "agent_cost": {
+    "runtime_seconds": 3.202491000003647,
+    "input_tokens": 13147,
+    "output_tokens": 702,
+    "total_tokens": 13849,
+    "estimated_api_cost_usd": 0.0016657
+  },
+  "development_fit": {
+    "runtime_seconds": 0.0335215000086464,
+    "model_fits": 6
+  },
+  "model_file": "level2_frozen_model.joblib",
+  "model_saved": true,
+  "model_sha256": "1dcc9e084df6b47c8bb17a98e59b9759b84da7217ce0e07a8d4e52140acfd1a7",
+  "model_save_runtime_seconds": 0.02899919997435063
+}
+
+

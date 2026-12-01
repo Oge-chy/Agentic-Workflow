@@ -1,0 +1,132 @@
+{
+  "status": "completed",
+  "checkpointed_at_utc": "2026-11-23T21:17:18.687754+00:00",
+  "test_evaluated": false,
+  "development_rows_seen_by_agent": 455,
+  "agent_decision": {
+    "classifier": "LR",
+    "feature_method": "anova_kbest",
+    "selected_k": 10,
+    "selected_features": [
+      "radius1",
+      "perimeter1",
+      "area1",
+      "concavity1",
+      "concave_points1",
+      "radius3",
+      "perimeter3",
+      "area3",
+      "concavity3",
+      "concave_points3"
+    ],
+    "final_report": "Feature\u2011selection path: ANOVA SelectKBest with k=10 (top 10 features).\\nSelected classifier: Logistic Regression (LR).\\nEvaluation report (5\u2011fold CV):\\n- Accuracy: 0.9538\\n- Precision: 0.9584\\n- Recall: 0.9176\\n- F1\u2011score: 0.9370\\n- AUC: 0.9851\\nMetric used for comparison: F1\u2011score.\\nReasoning: LR achieved the highest mean F1 among all allowed classifiers (LR 0.9370, SVC 0.9290, RF 0.9288, GB 0.9218, XGB 0.9282). The ANOVA SelectKBest path was chosen after inspecting the ANOVA scores, which showed a clear drop after the 10th feature, indicating diminishing returns.\\nBest observed configuration: LR with ANOVA SelectKBest (k=10).\\nNumber of successful evaluations: 5 classifiers evaluated.",
+    "evaluation_history": [
+      {
+        "model": "LR",
+        "feature_method": "anova_kbest",
+        "features": null,
+        "k": 10,
+        "f1_mean": 0.9369975714313806,
+        "f1_std": 0.04870725638690679,
+        "metrics_mean": {
+          "Accuracy": 0.9538461538461538,
+          "Precision": 0.9583928571428573,
+          "Recall": 0.9176470588235294,
+          "F1": 0.9369975714313806,
+          "AUC": 0.9851393188854489
+        },
+        "fit_count": 5,
+        "cv_runtime": 0.22961470001609996
+      },
+      {
+        "model": "SVC",
+        "feature_method": "anova_kbest",
+        "features": null,
+        "k": 10,
+        "f1_mean": 0.9289288489288487,
+        "f1_std": 0.04447368352213557,
+        "metrics_mean": {
+          "Accuracy": 0.9494505494505494,
+          "Precision": 0.9679435483870968,
+          "Recall": 0.8941176470588236,
+          "F1": 0.9289288489288487,
+          "AUC": 0.9797729618163056
+        },
+        "fit_count": 5,
+        "cv_runtime": 0.21284359996207058
+      },
+      {
+        "model": "RF",
+        "feature_method": "anova_kbest",
+        "features": null,
+        "k": 10,
+        "f1_mean": 0.9288252478648324,
+        "f1_std": 0.04217149740856988,
+        "metrics_mean": {
+          "Accuracy": 0.9472527472527472,
+          "Precision": 0.9354228925196668,
+          "Recall": 0.9235294117647058,
+          "F1": 0.9288252478648324,
+          "AUC": 0.9804437564499484
+        },
+        "fit_count": 5,
+        "cv_runtime": 1.7493273000000045
+      },
+      {
+        "model": "GB",
+        "feature_method": "anova_kbest",
+        "features": null,
+        "k": 10,
+        "f1_mean": 0.9218010888095248,
+        "f1_std": 0.030491156667091405,
+        "metrics_mean": {
+          "Accuracy": 0.9428571428571428,
+          "Precision": 0.9456668063119675,
+          "Recall": 0.9,
+          "F1": 0.9218010888095248,
+          "AUC": 0.9829721362229102
+        },
+        "fit_count": 5,
+        "cv_runtime": 1.4802341000176966
+      },
+      {
+        "model": "XGB",
+        "feature_method": "anova_kbest",
+        "features": null,
+        "k": 10,
+        "f1_mean": 0.9282251593249036,
+        "f1_std": 0.044317378815570144,
+        "metrics_mean": {
+          "Accuracy": 0.9472527472527472,
+          "Precision": 0.9399749254540526,
+          "Recall": 0.9176470588235294,
+          "F1": 0.9282251593249036,
+          "AUC": 0.9785345717234263
+        },
+        "fit_count": 5,
+        "cv_runtime": 1.1951247999677435
+      }
+    ]
+  },
+  "development_cv": {
+    "folds": 5,
+    "best_f1_mean": 0.9369975714313806,
+    "best_f1_sd": 0.04870725638690679,
+    "runtime_seconds": 4.867144499963615
+  },
+  "agent_cost": {
+    "runtime_seconds": 11.281908200006,
+    "input_tokens": 28980,
+    "output_tokens": 1643,
+    "total_tokens": 30623,
+    "estimated_api_cost_usd": 0.0037195
+  },
+  "development_fit": {
+    "runtime_seconds": 0.02957289997721091,
+    "model_fits": 26
+  },
+  "model_file": "level3_frozen_model.joblib",
+  "model_saved": true,
+  "model_sha256": "1dcc9e084df6b47c8bb17a98e59b9759b84da7217ce0e07a8d4e52140acfd1a7",
+  "model_save_runtime_seconds": 0.015765200019814074
+}

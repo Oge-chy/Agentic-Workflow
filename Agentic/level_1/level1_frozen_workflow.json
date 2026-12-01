@@ -1,0 +1,38 @@
+{
+  "freeze_id": "f47767b5b23a7c78fbef71d4794e5da5e71b4d23e6897a2beae1bef4d88ef122",
+  "frozen_configuration": {
+    "level": 1,
+    "dataset": "UCI Breast Cancer Wisconsin Diagnostic (UCI ID 17)",
+    "classifier": "LogisticRegression",
+    "features": "all available features",
+    "preprocessing": "StandardScaler fitted within the classifier pipeline",
+    "development_validation": "5-fold stratified cross-validation",
+    "final_split": "stratified 80/20 split with random_state=42",
+    "positive_class": "malignant (M), encoded as 1",
+    "test_policy": "fit once on all development rows; score reserved test rows once"
+  },
+  "development_rows": 455,
+  "final_test_rows": 114,
+  "test_evaluation_count": 1,
+  "evaluated_at_utc": "2026-11-23T21:14:56.719804+00:00",
+  "test_metrics": {
+    "Accuracy": 0.9649122807017544,
+    "Precision": 0.975,
+    "Recall": 0.9285714285714286,
+    "F1": 0.9512195121951219,
+    "AUC": 0.996031746031746
+  },
+  "computation": {
+    "model_fit_count": 1,
+    "fit_wall_seconds": 0.02587769995443523,
+    "fit_cpu_seconds": 0.03125,
+    "test_scoring_wall_seconds": 0.0256154999951832,
+    "test_scoring_cpu_seconds": 0.015625,
+    "evaluation_wall_seconds": 0.05227970000123605,
+    "evaluation_cpu_seconds": 0.046875,
+    "agent_api_cost_usd": 0.0,
+    "agent_tokens": 0
+  },
+  "results_file": "level1_final_test.csv",
+  "test_data_source": "UCI ucimlrepo fetch_ucirepo(id=17)"
+}

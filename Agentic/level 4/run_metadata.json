@@ -1,0 +1,21 @@
+{
+  "dataset": "UCI Breast Cancer Wisconsin Diagnostic (UCI ID 17)",
+  "development_rows": 455,
+  "permanent_test_rows_reserved": 114,
+  "test_partition_accessed_by_agents": false,
+  "outer_method": "one stratified 80/20 holdout per seed, reused for all repeats",
+  "outer_repeats_per_seed": 3,
+  "outer_run_count": 9,
+  "repeats_reuse_same_holdout_and_cv_folds": true,
+  "outer_seeds": [
+    11,
+    42,
+    67
+  ],
+  "development_cv_folds": 5,
+  "positive_class": "M (encoded 1)",
+  "agent_model_id": "openai/gpt-oss-20b",
+  "agent_provider": "groq",
+  "input_price_per_million_tokens_usd": 0.1,
+  "output_price_per_million_tokens_usd": 0.5
+}
