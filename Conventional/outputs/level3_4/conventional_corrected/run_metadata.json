@@ -1,0 +1,14 @@
+{
+  "Workflow": "conventional_pipeline_evaluation",
+  "Random_Seeds": [
+    11,
+    42,
+    67
+  ],
+  "CV_Folds": 5,
+  "Repeated_Runs_Per_Pipeline": 3,
+  "Split_Random_State": 42,
+  "Selection_Metric": "final 455-row CV recall, then F1",
+  "Final_CV_Seed": 42,
+  "Test_Scored": false
+}

@@ -1,0 +1,16 @@
+{
+  "Workflow": "Level 1 conventional fixed LR",
+  "Random_Seeds": [
+    11,
+    42,
+    67
+  ],
+  "Repeats_Per_Seed": 3,
+  "CV_Folds": 5,
+  "Outer_Train_Rows": 364,
+  "Outer_Validation_Rows": 91,
+  "Outer_Split_Source": "C:\\Users\\ogeuc\\Downloads\\level_2_qwen\\split_manifest.csv",
+  "Test_Scored": true,
+  "Results_Directory": "C:\\Users\\ogeuc\\Downloads\\Conventional\\outputs\\level1\\conventional",
+  "Final_Test_Metrics_Path": "conventional_final_test.csv"
+}
