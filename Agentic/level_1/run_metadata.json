@@ -14,8 +14,8 @@
   ],
   "development_cv_folds": 5,
   "positive_class": "M (encoded 1)",
-  "agent_model_id": "openai/gpt-oss-20b",
-  "agent_provider": "groq",
-  "input_price_per_million_tokens_usd": 0.1,
-  "output_price_per_million_tokens_usd": 0.5
+  "agent_model_id": "gpt-4o-mini",
+  "agent_provider": "openai",
+  "input_price_per_million_tokens_usd": 0.15,
+  "output_price_per_million_tokens_usd": 0.6
 }

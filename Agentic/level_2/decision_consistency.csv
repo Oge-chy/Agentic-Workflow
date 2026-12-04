@@ -1,3 +1,4 @@
 Level,Decision_Field,Decision,Count,Proportion
 2,Feature_Method,anova_kbest,9,1.0
-2,Selected_k,10,9,1.0
+2,Selected_k,10,6,0.6666666666666666
+2,Selected_k,5,3,0.3333333333333333

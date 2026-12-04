@@ -14,7 +14,7 @@
   "development_rows": 455,
   "final_test_rows": 114,
   "test_evaluation_count": 1,
-  "evaluated_at_utc": "2026-11-23T21:14:56.719804+00:00",
+  "evaluated_at_utc": "2026-12-03T20:42:33.087581+00:00",
   "test_metrics": {
     "Accuracy": 0.9649122807017544,
     "Precision": 0.975,
@@ -24,12 +24,12 @@
   },
   "computation": {
     "model_fit_count": 1,
-    "fit_wall_seconds": 0.02587769995443523,
-    "fit_cpu_seconds": 0.03125,
-    "test_scoring_wall_seconds": 0.0256154999951832,
-    "test_scoring_cpu_seconds": 0.015625,
-    "evaluation_wall_seconds": 0.05227970000123605,
-    "evaluation_cpu_seconds": 0.046875,
+    "fit_wall_seconds": 0.029418099991744384,
+    "fit_cpu_seconds": 0.015625,
+    "test_scoring_wall_seconds": 0.03738350002095103,
+    "test_scoring_cpu_seconds": 0.03125,
+    "evaluation_wall_seconds": 0.06783379998523742,
+    "evaluation_cpu_seconds": 0.0625,
     "agent_api_cost_usd": 0.0,
     "agent_tokens": 0
   },

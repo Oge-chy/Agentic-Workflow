@@ -1,21 +1,16 @@
 {
   "status": "completed",
-  "checkpointed_at_utc": "2026-11-23T21:15:51.762523+00:00",
+  "checkpointed_at_utc": "2026-12-03T21:31:52.858423+00:00",
   "test_evaluated": false,
   "development_rows_seen_by_agent": 455,
   "agent_decision": {
     "feature_method": "anova_kbest",
-    "selected_k": 10,
+    "selected_k": 5,
     "selected_features": [
-      "radius1",
       "perimeter1",
-      "area1",
-      "concavity1",
       "concave_points1",
       "radius3",
       "perimeter3",
-      "area3",
-      "concavity3",
       "concave_points3"
     ],
     "actions": [
@@ -76,45 +71,45 @@
         "p_value": 1.8208075772138832e-54
       }
     ],
-    "final_report": "{'Selected feature-selection path': 'Path B \u2013 ANOVA SelectKBest with k=10', 'Selected k': 10, 'Mean CV F1': 0.9369975714313806, 'F1 standard deviation': 0.04870725638690679, 'Reasoning': 'The ANOVA analysis ranked the features by their discriminative power. The top 10 features (concave_points3, perimeter3, radius3, concave_points1, perimeter1, area3, radius1, area1, concavity1, concavity3) capture the majority of variance between benign and malignant samples while keeping the feature set compact. Selecting k=10 balances model simplicity and performance, avoiding overfitting and reducing computational cost compared to using all 30 features. Five\u2011fold cross\u2011validation confirms strong performance (F1 \u2248 0.937 \u00b1 0.049), indicating that this subset is robust and effective for the fixed Logistic Regression classifier.'}"
+    "final_report": "Selected feature-selection path: Path B (ANOVA SelectKBest)\n\nSelected features: ['concave_points3', 'perimeter3', 'radius3', 'concave_points1', 'perimeter1']\n\nMean CV Recall: 0.9059 (Standard Deviation: 0.0671)\nMean CV F1: 0.9216 (Standard Deviation: 0.0440)\n\nReasoning: Path B was chosen because it allows for a systematic selection of features based on their statistical significance as determined by ANOVA F scores. The top 5 features were selected based on their high F scores, which indicates their strong relationship with the target variable. This method balances computational efficiency with the ability to leverage statistical evidence for feature selection."
   },
   "development_cv": {
     "folds": 5,
     "metrics_mean": {
-      "Accuracy": 0.9538461538461538,
-      "Precision": 0.9583928571428573,
-      "Recall": 0.9176470588235294,
-      "F1": 0.9369975714313806,
-      "AUC": 0.9851393188854489
+      "Accuracy": 0.9428571428571428,
+      "Precision": 0.9404770940634318,
+      "Recall": 0.9058823529411765,
+      "F1": 0.9215668162471232,
+      "AUC": 0.9850361197110423
     },
     "metrics_sd": {
-      "Accuracy": 0.03594599392043106,
-      "Precision": 0.05743369069222884,
-      "Recall": 0.05261336417646565,
-      "F1": 0.04870725638690679,
-      "AUC": 0.013383106719585288
+      "Accuracy": 0.031467738600607344,
+      "Precision": 0.04701580956612377,
+      "Recall": 0.06706914265289048,
+      "F1": 0.044042475039995366,
+      "AUC": 0.012633998500201511
     },
     "fold_metrics": [
       {
-        "Accuracy": 0.9560439560439561,
+        "Accuracy": 0.945054945054945,
         "Precision": 1.0,
-        "Recall": 0.8823529411764706,
-        "F1": 0.9375,
-        "AUC": 0.9943240454076367
+        "Recall": 0.8529411764705882,
+        "F1": 0.9206349206349206,
+        "AUC": 0.9922600619195047
       },
       {
-        "Accuracy": 0.989010989010989,
-        "Precision": 1.0,
+        "Accuracy": 0.978021978021978,
+        "Precision": 0.9705882352941176,
         "Recall": 0.9705882352941176,
-        "F1": 0.9850746268656716,
+        "F1": 0.9705882352941176,
         "AUC": 0.9989680082559339
       },
       {
-        "Accuracy": 0.9120879120879121,
-        "Precision": 0.90625,
-        "Recall": 0.8529411764705882,
-        "F1": 0.8787878787878788,
-        "AUC": 0.9700722394220846
+        "Accuracy": 0.9010989010989011,
+        "Precision": 0.9032258064516129,
+        "Recall": 0.8235294117647058,
+        "F1": 0.8615384615384616,
+        "AUC": 0.9716202270381837
       },
       {
         "Accuracy": 0.9230769230769231,
@@ -124,32 +119,30 @@
         "AUC": 0.9716202270381837
       },
       {
-        "Accuracy": 0.989010989010989,
-        "Precision": 1.0,
+        "Accuracy": 0.967032967032967,
+        "Precision": 0.9428571428571428,
         "Recall": 0.9705882352941176,
-        "F1": 0.9850746268656716,
+        "F1": 0.9565217391304348,
         "AUC": 0.9907120743034056
       }
     ],
-    "f1_mean": 0.9369975714313806,
-    "f1_sd": 0.04870725638690679,
-    "runtime_seconds": 0.2320175000349991
+    "f1_mean": 0.9215668162471232,
+    "f1_sd": 0.044042475039995366,
+    "runtime_seconds": 0.21640689999912865
   },
   "agent_cost": {
-    "runtime_seconds": 3.202491000003647,
-    "input_tokens": 13147,
-    "output_tokens": 702,
-    "total_tokens": 13849,
-    "estimated_api_cost_usd": 0.0016657
+    "runtime_seconds": 8.126714000012726,
+    "input_tokens": 12991,
+    "output_tokens": 222,
+    "total_tokens": 13213,
+    "estimated_api_cost_usd": 0.00208185
   },
   "development_fit": {
-    "runtime_seconds": 0.0335215000086464,
+    "runtime_seconds": 0.02839220000896603,
     "model_fits": 6
   },
   "model_file": "level2_frozen_model.joblib",
   "model_saved": true,
-  "model_sha256": "1dcc9e084df6b47c8bb17a98e59b9759b84da7217ce0e07a8d4e52140acfd1a7",
-  "model_save_runtime_seconds": 0.02899919997435063
+  "model_sha256": "5dba3882721cd9da39d62bf3fa8df896e067175c1729f335f6e6d1423091ff66",
+  "model_save_runtime_seconds": 0.008421000005910173
 }
-
-

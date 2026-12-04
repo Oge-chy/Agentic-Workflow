@@ -1,132 +1,137 @@
 {
   "status": "completed",
-  "checkpointed_at_utc": "2026-11-23T21:17:18.687754+00:00",
+  "checkpointed_at_utc": "2026-12-03T21:32:38.806078+00:00",
   "test_evaluated": false,
   "development_rows_seen_by_agent": 455,
   "agent_decision": {
     "classifier": "LR",
     "feature_method": "anova_kbest",
-    "selected_k": 10,
+    "selected_k": 5,
     "selected_features": [
-      "radius1",
       "perimeter1",
-      "area1",
-      "concavity1",
       "concave_points1",
       "radius3",
       "perimeter3",
-      "area3",
-      "concavity3",
       "concave_points3"
     ],
-    "final_report": "Feature\u2011selection path: ANOVA SelectKBest with k=10 (top 10 features).\\nSelected classifier: Logistic Regression (LR).\\nEvaluation report (5\u2011fold CV):\\n- Accuracy: 0.9538\\n- Precision: 0.9584\\n- Recall: 0.9176\\n- F1\u2011score: 0.9370\\n- AUC: 0.9851\\nMetric used for comparison: F1\u2011score.\\nReasoning: LR achieved the highest mean F1 among all allowed classifiers (LR 0.9370, SVC 0.9290, RF 0.9288, GB 0.9218, XGB 0.9282). The ANOVA SelectKBest path was chosen after inspecting the ANOVA scores, which showed a clear drop after the 10th feature, indicating diminishing returns.\\nBest observed configuration: LR with ANOVA SelectKBest (k=10).\\nNumber of successful evaluations: 5 classifiers evaluated.",
+    "final_report": "Selected feature-selection path: ANOVA SelectKBest with k=5.\n\nSelected features: Top 5 features based on ANOVA scores.\n\nSelected classifier: XGB (Extreme Gradient Boosting).\n\nEvaluation report:\n- Mean Recall: 0.9\n- Mean F1: 0.9218114104205654\n- Accuracy: 0.9428571428571428\n- Precision: 0.9471530804998547\n- AUC: 0.9752837977296182\n- Number of successful evaluations: 5\n\nReasoning:\n- ANOVA SelectKBest was chosen for its effectiveness in identifying the most relevant features based on statistical significance, which is crucial for model performance.\n- XGB was selected as the classifier due to its high mean recall and F1 score, indicating strong predictive performance and robustness in handling the data.",
     "evaluation_history": [
-      {
-        "model": "LR",
-        "feature_method": "anova_kbest",
-        "features": null,
-        "k": 10,
-        "f1_mean": 0.9369975714313806,
-        "f1_std": 0.04870725638690679,
-        "metrics_mean": {
-          "Accuracy": 0.9538461538461538,
-          "Precision": 0.9583928571428573,
-          "Recall": 0.9176470588235294,
-          "F1": 0.9369975714313806,
-          "AUC": 0.9851393188854489
-        },
-        "fit_count": 5,
-        "cv_runtime": 0.22961470001609996
-      },
       {
         "model": "SVC",
         "feature_method": "anova_kbest",
         "features": null,
-        "k": 10,
-        "f1_mean": 0.9289288489288487,
-        "f1_std": 0.04447368352213557,
+        "k": 5,
+        "recall_mean": 0.8941176470588236,
+        "recall_std": 0.06771096725424318,
+        "f1_mean": 0.9289596409283316,
+        "f1_std": 0.04307241494246976,
         "metrics_mean": {
           "Accuracy": 0.9494505494505494,
-          "Precision": 0.9679435483870968,
+          "Precision": 0.969449715370019,
           "Recall": 0.8941176470588236,
-          "F1": 0.9289288489288487,
-          "AUC": 0.9797729618163056
+          "F1": 0.9289596409283316,
+          "AUC": 0.9802889576883385
         },
         "fit_count": 5,
-        "cv_runtime": 0.21284359996207058
+        "cv_runtime": 0.9955935000034515
+      },
+      {
+        "model": "LR",
+        "feature_method": "anova_kbest",
+        "features": null,
+        "k": 5,
+        "recall_mean": 0.9058823529411765,
+        "recall_std": 0.06706914265289048,
+        "f1_mean": 0.9215668162471232,
+        "f1_std": 0.044042475039995366,
+        "metrics_mean": {
+          "Accuracy": 0.9428571428571428,
+          "Precision": 0.9404770940634318,
+          "Recall": 0.9058823529411765,
+          "F1": 0.9215668162471232,
+          "AUC": 0.9850361197110423
+        },
+        "fit_count": 5,
+        "cv_runtime": 1.0528074000030756
       },
       {
         "model": "RF",
         "feature_method": "anova_kbest",
         "features": null,
-        "k": 10,
-        "f1_mean": 0.9288252478648324,
-        "f1_std": 0.04217149740856988,
+        "k": 5,
+        "recall_mean": 0.8941176470588236,
+        "recall_std": 0.05733408438122921,
+        "f1_mean": 0.9154717256209792,
+        "f1_std": 0.042045590238256485,
         "metrics_mean": {
-          "Accuracy": 0.9472527472527472,
-          "Precision": 0.9354228925196668,
-          "Recall": 0.9235294117647058,
-          "F1": 0.9288252478648324,
-          "AUC": 0.9804437564499484
+          "Accuracy": 0.9384615384615385,
+          "Precision": 0.9403012325704208,
+          "Recall": 0.8941176470588236,
+          "F1": 0.9154717256209792,
+          "AUC": 0.9753353973168213
         },
         "fit_count": 5,
-        "cv_runtime": 1.7493273000000045
+        "cv_runtime": 3.5091888000024483
       },
       {
         "model": "GB",
         "feature_method": "anova_kbest",
         "features": null,
-        "k": 10,
-        "f1_mean": 0.9218010888095248,
-        "f1_std": 0.030491156667091405,
+        "k": 5,
+        "recall_mean": 0.876470588235294,
+        "recall_std": 0.05261336417646565,
+        "f1_mean": 0.8999706823027719,
+        "f1_std": 0.029014937619197045,
         "metrics_mean": {
-          "Accuracy": 0.9428571428571428,
-          "Precision": 0.9456668063119675,
-          "Recall": 0.9,
-          "F1": 0.9218010888095248,
-          "AUC": 0.9829721362229102
+          "Accuracy": 0.9274725274725274,
+          "Precision": 0.9275200278648554,
+          "Recall": 0.876470588235294,
+          "F1": 0.8999706823027719,
+          "AUC": 0.9756965944272444
         },
         "fit_count": 5,
-        "cv_runtime": 1.4802341000176966
+        "cv_runtime": 3.5968170999840368
       },
       {
         "model": "XGB",
         "feature_method": "anova_kbest",
         "features": null,
-        "k": 10,
-        "f1_mean": 0.9282251593249036,
-        "f1_std": 0.044317378815570144,
+        "k": 5,
+        "recall_mean": 0.9,
+        "recall_std": 0.04460514967089148,
+        "f1_mean": 0.9218114104205654,
+        "f1_std": 0.032136738144455945,
         "metrics_mean": {
-          "Accuracy": 0.9472527472527472,
-          "Precision": 0.9399749254540526,
-          "Recall": 0.9176470588235294,
-          "F1": 0.9282251593249036,
-          "AUC": 0.9785345717234263
+          "Accuracy": 0.9428571428571428,
+          "Precision": 0.9471530804998547,
+          "Recall": 0.9,
+          "F1": 0.9218114104205654,
+          "AUC": 0.9752837977296182
         },
         "fit_count": 5,
-        "cv_runtime": 1.1951247999677435
+        "cv_runtime": 4.132497200014768
       }
     ]
   },
   "development_cv": {
     "folds": 5,
-    "best_f1_mean": 0.9369975714313806,
-    "best_f1_sd": 0.04870725638690679,
-    "runtime_seconds": 4.867144499963615
+    "best_f1_mean": 0.9215668162471232,
+    "best_f1_sd": 0.044042475039995366,
+    "runtime_seconds": 13.28690400000778
   },
   "agent_cost": {
-    "runtime_seconds": 11.281908200006,
-    "input_tokens": 28980,
-    "output_tokens": 1643,
-    "total_tokens": 30623,
-    "estimated_api_cost_usd": 0.0037195
+    "runtime_seconds": 21.13879860000452,
+    "input_tokens": 10708,
+    "output_tokens": 320,
+    "total_tokens": 11028,
+    "estimated_api_cost_usd": 0.0017982
   },
   "development_fit": {
-    "runtime_seconds": 0.02957289997721091,
+    "runtime_seconds": 0.026913599984254688,
     "model_fits": 26
   },
   "model_file": "level3_frozen_model.joblib",
   "model_saved": true,
-  "model_sha256": "1dcc9e084df6b47c8bb17a98e59b9759b84da7217ce0e07a8d4e52140acfd1a7",
-  "model_save_runtime_seconds": 0.015765200019814074
+  "model_sha256": "5dba3882721cd9da39d62bf3fa8df896e067175c1729f335f6e6d1423091ff66",
+  "model_save_runtime_seconds": 0.0064997999870684
 }
